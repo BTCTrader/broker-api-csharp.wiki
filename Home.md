@@ -1,1 +1,2 @@
-Hi from Bughunter ( Takeovered)
+
+Welcome to BTCTrader
